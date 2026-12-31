@@ -26,6 +26,11 @@
 
 React, TypeScript, Three.js, MediaPipe.
 
+## Documentation
+
+- [Documentation](docs/README.md): features, platforms and how to try it
+- [Changelog](CHANGELOG.md): what changed and when
+
 ## Credits
 
 The person on the landing page is a synthetic image from [synthetic-identity-faces](https://huggingface.co/datasets/willalexm/synthetic-identity-faces) by willalexm (CC BY 4.0, resized).
@@ -33,6 +38,8 @@ The person on the landing page is a synthetic image from [synthetic-identity-fac
 ## Source
 
 The code is in a private repository.
+
+<p align="center"><img src="assets/source/private-repo.png" width="760" alt="Private repository on GitHub" /><br><sub>The private repository on GitHub.</sub></p>
 
 ## Previews
 
